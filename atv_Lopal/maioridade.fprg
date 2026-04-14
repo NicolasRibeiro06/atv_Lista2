@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 03:20:00 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODQ0OzIwMjYtMDQtMTM7IjExOjE5OjE5ICI7Mjg2Mg=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODQ0OzIwMjYtMDQtMTM7IjAzOjIwOjAwICI7NjsyOTU4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="idade" type="Real" array="False" size=""/>
+            <output expression="&quot;informe a sua idade&quot;" newline="True"/>
+            <input variable="idade"/>
+            <if expression="idade&gt;=18">
+                <then>
+                    <assign variable="idade" expression="18"/>
+                    <output expression="&quot;poder&#225; dirigir&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="idade" expression="17"/>
+                    <output expression="&quot;n&#227;o poder&#225; dirigir&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

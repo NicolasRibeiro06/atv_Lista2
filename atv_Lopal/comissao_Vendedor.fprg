@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 02:36:02 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODQ0OzIwMjYtMDQtMTM7IjExOjE5OjE5ICI7Mjg2Mg=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODQ0OzIwMjYtMDQtMTM7IjAyOjM2OjAyICI7NTsyOTY1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valorProduto, comissao" type="Real" array="False" size=""/>
+            <output expression="&quot;informe o valor do produto&quot;" newline="True"/>
+            <input variable="valorProduto"/>
+            <if expression="valorProduto&lt;=5000">
+                <then>
+                    <assign variable="comissao" expression="valorProduto * 0.05"/>
+                    <output expression="&quot;o valor da comiss&#227;o &#233;: &quot; &amp; comissao" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="comissao" expression="valorProduto * 0.10"/>
+                    <output expression="&quot;o valor da comiss&#227;o &#233;:&quot; &amp; comissao" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

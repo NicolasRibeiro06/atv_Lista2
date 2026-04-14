@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 01:40:12 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODQ0OzIwMjYtMDQtMTM7IjExOjE5OjE5ICI7Mjg2Mg=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODQ0OzIwMjYtMDQtMTM7IjAxOjQwOjEyICI7MTsyOTU2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="soma, n1, n2, n3" type="Real" array="False" size=""/>
+            <output expression="&quot;informe o primeiro n&#250;mero da soma&quot;" newline="True"/>
+            <input variable="n1"/>
+            <output expression="&quot;informe o segundo n&#250;mero da soma&quot;" newline="True"/>
+            <input variable="n2"/>
+            <output expression="&quot;informe o terceiro numero da soma&quot;" newline="True"/>
+            <input variable="n3"/>
+            <assign variable="soma" expression="n1+n2+n3"/>
+            <output expression="&quot;A soma dos tres n&#250;meros &#233;:&quot; &amp; soma" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
